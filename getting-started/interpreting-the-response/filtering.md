@@ -11,7 +11,6 @@ There are a number of options that may modify the filter behaviour. These are ap
 * **\_\_LESSTHAN**: Return the results that are less than or equal to the value.
 * **\_\_GREATERTHAN**: Return the results that are greater than or equal to the value.
 * **\_\_NOT**: Return the results that are not equal to the value.
-* **\_\_EMPTY**: Returns results that are empty
 
 If you want to search for ‘Null’ values, you can use the special value ‘**ISNULL**’ for the filter value.
 
